@@ -1,0 +1,297 @@
+[gd_scene load_steps=31 format=3 uid="uid://bj3fr5s0r5sou"]
+
+[ext_resource type="Script" uid="uid://cqv8up2af4nfs" path="res://scripts/main.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://bt6wn6odfyqsf" path="res://scripts/task_input_panel.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://12rlfnicg252" path="res://sprites/hackathon_bg.png" id="3_sugp2"]
+[ext_resource type="Script" uid="uid://odx2wepg250f" path="res://scripts/task_description.gd" id="4_jyhfs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ya4ey"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eb6dy"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_trceg"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8y0u"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jkv2x"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbj1t"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muem4"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dp3eg"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ld40"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gqmmt"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yc10j"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jscy8"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pm3ni"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tipki"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6xl0"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tefeu"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85g3d"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_choun"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbgi4"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyhfs"]
+bg_color = Color(0.623529, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vxglm"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2f3dj"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yq6so"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y6deb"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_og1vs"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2wyq8"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[node name="Main" type="Control" node_paths=PackedStringArray("task_input_panel", "task_output_panel", "sorter", "task_description", "delete_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0wfyh")
+task_input_panel = NodePath("TaskInputPanel")
+task_output_panel = NodePath("ScrollContainer/TaskOutputPanel")
+sorter = NodePath("ScrollContainer/TaskOutputPanel/Sorter")
+task_description = NodePath("TaskDescription")
+delete_button = NodePath("TaskDescription/Delete")
+
+[node name="TaskInputPanel" type="VBoxContainer" parent="." node_paths=PackedStringArray("hours", "minutes", "am_pm", "task_output_panel", "task_description", "main")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_right = 601.0
+offset_bottom = 650.0
+mouse_filter = 0
+script = ExtResource("1_o5qli")
+hours = NodePath("HBoxContainer/Hours")
+minutes = NodePath("HBoxContainer/Minutes")
+am_pm = NodePath("HBoxContainer/AMPM")
+task_output_panel = NodePath("../ScrollContainer/TaskOutputPanel")
+task_description = NodePath("../TaskDescription")
+main = NodePath("..")
+
+[node name="Title" type="LineEdit" parent="TaskInputPanel"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_ya4ey")
+placeholder_text = "Input task title here.."
+
+[node name="Description" type="LineEdit" parent="TaskInputPanel"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/selection_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_eb6dy")
+placeholder_text = "Input description"
+
+[node name="DayOption" type="OptionButton" parent="TaskInputPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_trceg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_a8y0u")
+theme_override_styles/normal = SubResource("StyleBoxFlat_jkv2x")
+item_count = 8
+popup/item_0/text = "Sunday"
+popup/item_0/id = 0
+popup/item_1/text = "Monday"
+popup/item_1/id = 1
+popup/item_2/text = "Tuesday"
+popup/item_2/id = 2
+popup/item_3/text = "Wednesday"
+popup/item_3/id = 3
+popup/item_4/text = "Thursday"
+popup/item_4/id = 4
+popup/item_5/text = "Friday"
+popup/item_5/id = 5
+popup/item_6/text = "Saturday"
+popup/item_6/id = 6
+popup/item_7/text = "Daily"
+popup/item_7/id = 7
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TaskInputPanel"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Hours" type="OptionButton" parent="TaskInputPanel/HBoxContainer"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_jbj1t")
+theme_override_styles/normal = SubResource("StyleBoxFlat_muem4")
+
+[node name="Minutes" type="OptionButton" parent="TaskInputPanel/HBoxContainer"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_dp3eg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0ld40")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gqmmt")
+
+[node name="AMPM" type="OptionButton" parent="TaskInputPanel/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_yc10j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jscy8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pm3ni")
+item_count = 2
+popup/item_0/text = "AM"
+popup/item_0/id = 0
+popup/item_1/text = "PM"
+popup/item_1/id = 12
+
+[node name="Submit" type="Button" parent="TaskInputPanel"]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/focus = SubResource("StyleBoxFlat_tipki")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_o6xl0")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_tefeu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_85g3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_choun")
+theme_override_styles/normal = SubResource("StyleBoxFlat_tbgi4")
+text = "SUBMIT"
+
+[node name="Background" type="TextureRect" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_sugp2")
+
+[node name="TaskDescription" type="ColorRect" parent="." node_paths=PackedStringArray("title", "description", "time_difference")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 409.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.843137, 0.705882, 0.619608, 1)
+script = ExtResource("4_jyhfs")
+title = NodePath("VBoxContainer/Title")
+description = NodePath("VBoxContainer/Description")
+time_difference = NodePath("VBoxContainer/TimeDifference")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TaskDescription"]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 1157.0
+offset_bottom = 232.0
+
+[node name="Title" type="Label" parent="TaskDescription/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+
+[node name="Description" type="Label" parent="TaskDescription/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+
+[node name="TimeDifference" type="Label" parent="TaskDescription/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+
+[node name="Exit" type="Button" parent="TaskDescription"]
+layout_mode = 0
+offset_right = 17.0
+offset_bottom = 11.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_jyhfs")
+text = "X"
+
+[node name="Delete" type="Button" parent="TaskDescription"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -206.0
+offset_top = -45.0
+offset_right = 206.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.843137, 0, 0, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_vxglm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2f3dj")
+theme_override_styles/normal = SubResource("StyleBoxFlat_yq6so")
+text = "DELETE"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -547.0
+offset_right = -3.0
+offset_bottom = 644.0
+grow_horizontal = 0
+
+[node name="TaskOutputPanel" type="VBoxContainer" parent="ScrollContainer"]
+custom_minimum_size = Vector2(550, 630)
+layout_mode = 2
+mouse_filter = 0
+
+[node name="Sorter" type="OptionButton" parent="ScrollContainer/TaskOutputPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_y6deb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_og1vs")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2wyq8")

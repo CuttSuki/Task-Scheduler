@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://b6if8w10pecxe"]
+
+[ext_resource type="Script" uid="uid://bthw8tghphltu" path="res://scripts/task.gd" id="1_kolu2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kolu2"]
+bg_color = Color(0.776471, 0.603922, 0.482353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5u8vp"]
+bg_color = Color(0.690196, 0.494118, 0.388235, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3qeyo"]
+bg_color = Color(0.843137, 0.705882, 0.619608, 1)
+
+[node name="Task" type="Button"]
+offset_right = 300.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_focus_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_colors/font_pressed_color = Color(0.180392, 0.121569, 0.0901961, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_kolu2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5u8vp")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3qeyo")
+text = "Task"
+script = ExtResource("1_kolu2")
